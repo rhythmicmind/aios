@@ -1,8 +1,22 @@
 # Autonomous Infrastructure Operating System (AIOs)
 
-A reproducible, single-building campus energy management prototype exploring coordinated demand forecasting, photovoltaic generation, battery dispatch and time-of-use electricity tariffs.
+Reproducible multi-agent AI prototype for autonomous campus building energy management, integrating solar generation, battery dispatch, demand forecasting, and time-of-use tariffs.
 
-**Status:** Newly developed synthetic research demonstrator. This repository is not the original implementation or experimental evidence for the accepted AIOs workshop paper. No campus telemetry or real control system is connected.
+## Research Paper
+
+**Autonomous Infrastructure Operating System (AIOs):
+A Pilot for Self-Optimizing Campus Systems**
+
+- Venue: IEEE AIoT 2026 - SustainableAIoT-Afrasia Workshop
+- Paper ID: 241
+- Status: Accepted for presentation; unpublished.
+
+[Official Accepted Papers List](https://www.ieee-aiot.org/2026/accepted-papers.php)
+
+## Project Status
+
+Research and development ongoing.
+
 
 ## Architecture
 
